@@ -1,0 +1,103 @@
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\legacyconnector\v1_12_2\net\minecraftforge\event\ForgeEventFactory.java:529: 警告: [removal] EventHooks 中的 onItemUseStart(LivingEntity,ItemStack,int) 已过时, 且标记为待删除
+        return EventHooks.onItemUseStart(living, Stacks1122.toModern(item), duration);
+                         ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\legacyconnector\v1_20_1\ForgeApiTail1201.java:164: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+    public static java.util.function.Supplier<net.neoforged.bus.api.IEventBus> busBus(net.neoforged.fml.common.EventBusSubscriber.Bus bus) {
+                                                                                                                                 ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\legacyconnector\v1_20_1\ForgeApiTail1201.java:165: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+        if (bus == net.neoforged.fml.common.EventBusSubscriber.Bus.MOD) {
+                                                              ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jdk\JdkCompat.java:72: 警告: [removal] java.lang 中的 SecurityManager 已过时, 且标记为待删除
+    public static void setSecurityManager(SecurityManager manager) {
+                                          ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\Jei1122Bridge.java:163: 警告: [removal] IIngredientSubtypeInterpreter 中的 apply(T,UidContext) 已过时, 且标记为待删除
+                        registration.registerSubtypeInterpreter(m, (stack, context) -> getSubtypeInfo(Stacks1122.fromModern(stack)));
+                                                                   ^
+  其中, T是类型变量:
+    T扩展已在接口 IIngredientSubtypeInterpreter中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\Jei1122Bridge.java:163: 警告: [removal] ISubtypeRegistration 中的 registerSubtypeInterpreter(Item,IIngredientSubtypeInterpreter<ItemStack>) 已过时, 且标记为待删除
+                        registration.registerSubtypeInterpreter(m, (stack, context) -> getSubtypeInfo(Stacks1122.fromModern(stack)));
+                                    ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\Jei1122Bridge.java:879: 警告: [removal] IRecipeCategory 中的 getTooltipStrings(T,IRecipeSlotsView,double,double) 已过时, 且标记为待删除
+        public List<Component> getTooltipStrings(Recipe recipe, IRecipeSlotsView slots, double mouseX, double mouseY) {
+                               ^
+  其中, T是类型变量:
+    T扩展已在接口 IRecipeCategory中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\LegacyConnectorJeiPlugin.java:56: 警告: [removal] IIngredientSubtypeInterpreter 中的 apply(T,UidContext) 已过时, 且标记为待删除
+            registration.registerSubtypeInterpreter(item, (stack, context) -> {
+                                                          ^
+  其中, T是类型变量:
+    T扩展已在接口 IIngredientSubtypeInterpreter中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\LegacyConnectorJeiPlugin.java:64: 警告: [removal] mezz.jei.api.ingredients.subtypes 中的 IIngredientSubtypeInterpreter 已过时, 且标记为待删除
+                return data.isEmpty() ? mezz.jei.api.ingredients.subtypes.IIngredientSubtypeInterpreter.NONE : data.toString();
+                                                                         ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\LegacyConnectorJeiPlugin.java:64: 警告: [removal] IIngredientSubtypeInterpreter 中的 NONE 已过时, 且标记为待删除
+                return data.isEmpty() ? mezz.jei.api.ingredients.subtypes.IIngredientSubtypeInterpreter.NONE : data.toString();
+                                                                                                       ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\LegacyConnectorJeiPlugin.java:56: 警告: [removal] ISubtypeRegistration 中的 registerSubtypeInterpreter(Item,IIngredientSubtypeInterpreter<ItemStack>) 已过时, 且标记为待删除
+            registration.registerSubtypeInterpreter(item, (stack, context) -> {
+                        ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\LegacyConnectorJeiPlugin.java:241: 警告: [removal] IRecipeCategory 中的 getTooltipStrings(T,IRecipeSlotsView,double,double) 已过时, 且标记为待删除
+        public List<Component> getTooltipStrings(NeiBridge.Recipe recipe, IRecipeSlotsView slots, double mouseX, double mouseY) {
+                               ^
+  其中, T是类型变量:
+    T扩展已在接口 IRecipeCategory中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\ModIngredientTypes.java:102: 警告: [removal] IIngredientHelper 中的 getWildcardId(V) 已过时, 且标记为待删除
+        public String getWildcardId(V ingredient) {
+                      ^
+  其中, V是类型变量:
+    V扩展已在接口 IIngredientHelper中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\ModIngredientTypes.java:97: 警告: [removal] IIngredientHelper 中的 getUniqueId(V,UidContext) 已过时, 且标记为待删除
+        public String getUniqueId(V ingredient, UidContext context) {
+                      ^
+  其中, V是类型变量:
+    V扩展已在接口 IIngredientHelper中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\jei\ModIngredientTypes.java:164: 警告: [removal] IIngredientRenderer 中的 getTooltip(T,TooltipFlag) 已过时, 且标记为待删除
+        public List<Component> getTooltip(V ingredient, TooltipFlag flag) {
+                               ^
+  其中, T是类型变量:
+    T扩展已在接口 IIngredientRenderer中声明的Object
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\compat\patchouli\ComponentContext1122.java:75: 警告: [removal] IComponentRenderContext 中的 registerButton(Button,int,Runnable) 已过时, 且标记为待删除
+        modern.registerButton(b, pageNum, onClick);
+              ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_12_2\client\ScreenEvents1122.java:387: 警告: [removal] ScreenEvent 中的 BackgroundRendered 已过时, 且标记为待删除
+    private static void onBackground(ScreenEvent.BackgroundRendered e) {
+                                                ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_20_1\migrate\BusCompat.java:13: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+    public static Supplier<IEventBus> bus(EventBusSubscriber.Bus bus) {
+                                                            ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_20_1\migrate\BusCompat.java:14: 警告: [removal] EventBusSubscriber 中的 Bus 已过时, 且标记为待删除
+        if (bus == EventBusSubscriber.Bus.MOD) return () -> ModLoadingContext.get().getActiveContainer().getEventBus();
+                                     ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_20_1\migrate\CuriosCompat.java:115: 警告: [removal] top.theillusivec4.curios.api.type.util 中的 ICuriosHelper 已过时, 且标记为待删除
+    public static LazyOptional<ICuriosItemHandler> getCuriosHandler(ICuriosHelper helper, LivingEntity entity) {
+                                                                    ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_20_1\migrate\CuriosCompat.java:119: 警告: [removal] top.theillusivec4.curios.api.type.util 中的 ICuriosHelper 已过时, 且标记为待删除
+    public static LazyOptional<net.neoforged.neoforge.items.IItemHandlerModifiable> getEquippedCurios(ICuriosHelper helper, LivingEntity entity) {
+                                                                                                      ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_20_1\migrate\CuriosCompat.java:123: 警告: [removal] top.theillusivec4.curios.api.type.util 中的 ICuriosHelper 已过时, 且标记为待删除
+    public static void addSlotModifier(ICuriosHelper helper, Multimap legacy, String identifier, UUID uuid, double amount, AttributeModifier.Operation operation) {
+                                       ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_7_10\bridge\FluidBridge.java:567: 警告: [removal] FluidType 中的 initializeClient(Consumer<IClientFluidTypeExtensions>) 已过时, 且标记为待删除
+        public void initializeClient(Consumer<IClientFluidTypeExtensions> consumer) {
+                    ^
+H:\MinecraftMods\Legacy-Connector-401\src\main\java\org\kylepitcock\legacyconnector\v1_7_10\entity\EntitySizes1710.java:87: 警告: [removal] java.lang 中的 ThreadDeath 已过时, 且标记为待删除
+        if (error instanceof ThreadDeath fatal) throw fatal;
+                             ^
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+24 个警告
+Declared 1827 missing legacy fields on hand-written shim classes
+Gave 514 shim event classes Forge's public no-arg constructor
+Widened access in 4519 shim classes
+Indexed 6142 shim classes -> H:\MinecraftMods\Legacy-Connector-401\build\generated\shimIndex\legacyconnector\shim-index.txt
+ok: 113 baseline mentions in 16 files, none new
+shim members: none removed (68 added since the snapshot; run --update to record them)
+注: H:\MinecraftMods\Legacy-Connector-401\src\test\java\org\kylepitcock\legacyconnector\v1_12_2\entity\SpawnData1122Test.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
